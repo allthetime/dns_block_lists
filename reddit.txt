@@ -1,16 +1,16 @@
-reddit.com
-www.reddit.com
-old.reddit.com
-new.reddit.com
-np.reddit.com
-r.reddit.com
-amp.reddit.com
-oauth.reddit.com
-out.reddit.com
-redd.it
-redditmedia.com
-redditstatic.com
-v.redd.it
-preview.redd.it
-i.redd.it
-a.redd.it
+127.0.0.1 reddit.com
+127.0.0.1 www.reddit.com
+127.0.0.1 old.reddit.com
+127.0.0.1 new.reddit.com
+127.0.0.1 np.reddit.com
+127.0.0.1 r.reddit.com
+127.0.0.1 amp.reddit.com
+127.0.0.1 oauth.reddit.com
+127.0.0.1 out.reddit.com
+127.0.0.1 redd.it
+127.0.0.1 redditmedia.com
+127.0.0.1 redditstatic.com
+127.0.0.1 v.redd.it
+127.0.0.1 preview.redd.it
+127.0.0.1 i.redd.it
+127.0.0.1 a.redd.it
